@@ -67,8 +67,3 @@ This project does **not** implement Model-Based, Utility-Based or Learning-Based
 - 503/504 means Gemini is temporarily unavailable/busy. FitBot retries automatically, then provides a basic offline response. No code can guarantee Google's service availability.
 - 429 may mean rate limit/quota. Wait or check your Google AI Studio quota.
 - Invalid key: revoke the exposed key and create a new one in Google AI Studio.
-
-## Security
-Never upload `.env` to GitHub or share its contents. `.env` is included in `.gitignore`.
-The API key previously shared in chat should be revoked. Use a newly generated key.
-This is an educational fitness assistant, not a medical service.
